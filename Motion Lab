@@ -1,0 +1,17 @@
+import streamlit as st
+
+st.title("🚀 Motion Lab")
+
+st.write("Hitung Kecepatan (GLB)")
+
+# Input
+jarak = st.number_input("Masukkan jarak (meter)")
+waktu = st.number_input("Masukkan waktu (detik)")
+
+# Tombol
+if st.button("Hitung"):
+    if waktu != 0:
+        kecepatan = jarak / waktu
+        st.success(f"Kecepatan = {kecepatan} m/s")
+    else:
+        st.error("Waktu tidak boleh nol!")
